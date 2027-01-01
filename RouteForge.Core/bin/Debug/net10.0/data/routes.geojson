@@ -1,0 +1,2288 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "ДЕПО: Нова Пошта №13",
+        "marker_color": "#000000",
+        "marker_size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.024888,
+          49.8558027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №53",
+        "demand": 2.0,
+        "route": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0284875,
+          49.8470836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №14",
+        "demand": 13.0,
+        "route": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0231205,
+          49.8383028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №200",
+        "demand": 2.0,
+        "route": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0192922,
+          49.8064236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №80",
+        "demand": 16.0,
+        "route": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.000594,
+          49.8309083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №15",
+        "demand": 1.0,
+        "route": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0043979,
+          49.8351152
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №11",
+        "demand": 13.0,
+        "route": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9926291,
+          49.8351195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №28",
+        "demand": 13.0,
+        "route": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.010377,
+          49.841425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №62",
+        "demand": 16.0,
+        "route": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0126408,
+          49.8440553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Маршрут #1",
+        "stroke": "#e6194b",
+        "stroke-width": 3,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.024888,
+            49.8558027
+          ],
+          [
+            24.0284875,
+            49.8470836
+          ],
+          [
+            24.0231205,
+            49.8383028
+          ],
+          [
+            24.0192922,
+            49.8064236
+          ],
+          [
+            24.000594,
+            49.8309083
+          ],
+          [
+            24.0043979,
+            49.8351152
+          ],
+          [
+            23.9926291,
+            49.8351195
+          ],
+          [
+            24.010377,
+            49.841425
+          ],
+          [
+            24.0126408,
+            49.8440553
+          ],
+          [
+            24.024888,
+            49.8558027
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №29",
+        "demand": 5.0,
+        "route": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0428489,
+          49.8672263
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №105",
+        "demand": 1.0,
+        "route": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0486377,
+          49.8732768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №2",
+        "demand": 8.0,
+        "route": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0662199,
+          49.8624604
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №44",
+        "demand": 19.0,
+        "route": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0728521,
+          49.7906044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №82",
+        "demand": 16.0,
+        "route": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.059911,
+          49.7897683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №32",
+        "demand": 6.0,
+        "route": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0536101,
+          49.7842823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №30",
+        "demand": 13.0,
+        "route": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0399655,
+          49.8132299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №98",
+        "demand": 1.0,
+        "route": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.040516,
+          49.845794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Маршрут #2",
+        "stroke": "#3cb44b",
+        "stroke-width": 3,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.024888,
+            49.8558027
+          ],
+          [
+            24.0428489,
+            49.8672263
+          ],
+          [
+            24.0486377,
+            49.8732768
+          ],
+          [
+            24.0662199,
+            49.8624604
+          ],
+          [
+            24.0728521,
+            49.7906044
+          ],
+          [
+            24.059911,
+            49.7897683
+          ],
+          [
+            24.0536101,
+            49.7842823
+          ],
+          [
+            24.0399655,
+            49.8132299
+          ],
+          [
+            24.040516,
+            49.845794
+          ],
+          [
+            24.024888,
+            49.8558027
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №125",
+        "demand": 22.0,
+        "route": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0115437,
+          49.8581794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №56",
+        "demand": 10.0,
+        "route": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9442817,
+          49.8715333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №93",
+        "demand": 4.0,
+        "route": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.968664,
+          49.8487
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №122",
+        "demand": 22.0,
+        "route": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0066585,
+          49.8343046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №66",
+        "demand": 18.0,
+        "route": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0031569,
+          49.8369864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Маршрут #3",
+        "stroke": "#4363d8",
+        "stroke-width": 3,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.024888,
+            49.8558027
+          ],
+          [
+            24.0115437,
+            49.8581794
+          ],
+          [
+            23.9442817,
+            49.8715333
+          ],
+          [
+            23.968664,
+            49.8487
+          ],
+          [
+            24.0066585,
+            49.8343046
+          ],
+          [
+            24.0031569,
+            49.8369864
+          ],
+          [
+            24.024888,
+            49.8558027
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №18",
+        "demand": 20.0,
+        "route": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.003011,
+          49.803911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №58",
+        "demand": 20.0,
+        "route": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9863533,
+          49.8127511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №37",
+        "demand": 9.0,
+        "route": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.97489,
+          49.81339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №94",
+        "demand": 4.0,
+        "route": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9223486,
+          49.8229785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №1",
+        "demand": 18.0,
+        "route": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9217062,
+          49.8206657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №27",
+        "demand": 2.0,
+        "route": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9708316,
+          49.8427015
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №61",
+        "demand": 3.0,
+        "route": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0045738,
+          49.8472673
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Маршрут #4",
+        "stroke": "#f58231",
+        "stroke-width": 3,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.024888,
+            49.8558027
+          ],
+          [
+            24.003011,
+            49.803911
+          ],
+          [
+            23.9863533,
+            49.8127511
+          ],
+          [
+            23.97489,
+            49.81339
+          ],
+          [
+            23.9223486,
+            49.8229785
+          ],
+          [
+            23.9217062,
+            49.8206657
+          ],
+          [
+            23.9708316,
+            49.8427015
+          ],
+          [
+            24.0045738,
+            49.8472673
+          ],
+          [
+            24.024888,
+            49.8558027
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №77",
+        "demand": 18.0,
+        "route": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.027366,
+          49.839712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №97",
+        "demand": 2.0,
+        "route": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9921772,
+          49.8223209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №23",
+        "demand": 13.0,
+        "route": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9782428,
+          49.8225873
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №12",
+        "demand": 17.0,
+        "route": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9770571,
+          49.8393588
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №69",
+        "demand": 14.0,
+        "route": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0139681,
+          49.8658306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №42",
+        "demand": 5.0,
+        "route": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0176232,
+          49.8616824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №124",
+        "demand": 1.0,
+        "route": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0276092,
+          49.8599782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Маршрут #5",
+        "stroke": "#911eb4",
+        "stroke-width": 3,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.024888,
+            49.8558027
+          ],
+          [
+            24.027366,
+            49.839712
+          ],
+          [
+            23.9921772,
+            49.8223209
+          ],
+          [
+            23.9782428,
+            49.8225873
+          ],
+          [
+            23.9770571,
+            49.8393588
+          ],
+          [
+            24.0139681,
+            49.8658306
+          ],
+          [
+            24.0176232,
+            49.8616824
+          ],
+          [
+            24.0276092,
+            49.8599782
+          ],
+          [
+            24.024888,
+            49.8558027
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №81",
+        "demand": 11.0,
+        "route": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0087506,
+          49.8390498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №70",
+        "demand": 20.0,
+        "route": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0011999,
+          49.8479642
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №26",
+        "demand": 20.0,
+        "route": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.932879,
+          49.8716274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №17",
+        "demand": 6.0,
+        "route": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9300347,
+          49.8711204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №89",
+        "demand": 1.0,
+        "route": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9283246,
+          49.8776672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №88",
+        "demand": 8.0,
+        "route": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0187365,
+          49.86068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №126",
+        "demand": 8.0,
+        "route": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0238327,
+          49.8463596
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Маршрут #6",
+        "stroke": "#46f0f0",
+        "stroke-width": 3,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.024888,
+            49.8558027
+          ],
+          [
+            24.0087506,
+            49.8390498
+          ],
+          [
+            24.0011999,
+            49.8479642
+          ],
+          [
+            23.932879,
+            49.8716274
+          ],
+          [
+            23.9300347,
+            49.8711204
+          ],
+          [
+            23.9283246,
+            49.8776672
+          ],
+          [
+            24.0187365,
+            49.86068
+          ],
+          [
+            24.0238327,
+            49.8463596
+          ],
+          [
+            24.024888,
+            49.8558027
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №99",
+        "demand": 12.0,
+        "route": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9813867,
+          49.8235703
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №72",
+        "demand": 1.0,
+        "route": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0013602,
+          49.8161518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №39",
+        "demand": 7.0,
+        "route": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0092706,
+          49.8091849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №47",
+        "demand": 15.0,
+        "route": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0429897,
+          49.7983308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №45",
+        "demand": 20.0,
+        "route": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0734804,
+          49.8017103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №96",
+        "demand": 11.0,
+        "route": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0707204,
+          49.8077414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №59",
+        "demand": 3.0,
+        "route": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0579137,
+          49.816565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №20",
+        "demand": 4.0,
+        "route": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.075226,
+          49.8272184
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №8",
+        "demand": 2.0,
+        "route": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0557601,
+          49.8707604
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Маршрут #7",
+        "stroke": "#f032e6",
+        "stroke-width": 3,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.024888,
+            49.8558027
+          ],
+          [
+            23.9813867,
+            49.8235703
+          ],
+          [
+            24.0013602,
+            49.8161518
+          ],
+          [
+            24.0092706,
+            49.8091849
+          ],
+          [
+            24.0429897,
+            49.7983308
+          ],
+          [
+            24.0734804,
+            49.8017103
+          ],
+          [
+            24.0707204,
+            49.8077414
+          ],
+          [
+            24.0579137,
+            49.816565
+          ],
+          [
+            24.075226,
+            49.8272184
+          ],
+          [
+            24.0557601,
+            49.8707604
+          ],
+          [
+            24.024888,
+            49.8558027
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №75",
+        "demand": 9.0,
+        "route": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0237741,
+          49.8482138
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №55",
+        "demand": 13.0,
+        "route": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.023149,
+          49.841602
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №7",
+        "demand": 22.0,
+        "route": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0395558,
+          49.8399579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №120",
+        "demand": 23.0,
+        "route": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0327208,
+          49.8343419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №55",
+        "demand": 4.0,
+        "route": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0322726,
+          49.8372592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Маршрут #8",
+        "stroke": "#e6194b",
+        "stroke-width": 3,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.024888,
+            49.8558027
+          ],
+          [
+            24.0237741,
+            49.8482138
+          ],
+          [
+            24.023149,
+            49.841602
+          ],
+          [
+            24.0395558,
+            49.8399579
+          ],
+          [
+            24.0327208,
+            49.8343419
+          ],
+          [
+            24.0322726,
+            49.8372592
+          ],
+          [
+            24.024888,
+            49.8558027
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №10",
+        "demand": 18.0,
+        "route": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0362456,
+          49.8362491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №38",
+        "demand": 17.0,
+        "route": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0458352,
+          49.8279814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №101",
+        "demand": 7.0,
+        "route": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0571118,
+          49.8198855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №64",
+        "demand": 5.0,
+        "route": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0346536,
+          49.826373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта",
+        "demand": 13.0,
+        "route": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0559157,
+          49.7921455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №16",
+        "demand": 7.0,
+        "route": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.058329,
+          49.7880365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №57",
+        "demand": 4.0,
+        "route": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0165156,
+          49.7893887
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №19",
+        "demand": 7.0,
+        "route": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0133405,
+          49.8227868
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Маршрут #9",
+        "stroke": "#3cb44b",
+        "stroke-width": 3,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.024888,
+            49.8558027
+          ],
+          [
+            24.0362456,
+            49.8362491
+          ],
+          [
+            24.0458352,
+            49.8279814
+          ],
+          [
+            24.0571118,
+            49.8198855
+          ],
+          [
+            24.0346536,
+            49.826373
+          ],
+          [
+            24.0559157,
+            49.7921455
+          ],
+          [
+            24.058329,
+            49.7880365
+          ],
+          [
+            24.0165156,
+            49.7893887
+          ],
+          [
+            24.0133405,
+            49.8227868
+          ],
+          [
+            24.024888,
+            49.8558027
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта",
+        "demand": 19.0,
+        "route": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9875336,
+          49.8533122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №22",
+        "demand": 19.0,
+        "route": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.967766,
+          49.8310618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №25",
+        "demand": 20.0,
+        "route": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9593895,
+          49.8217266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №78",
+        "demand": 1.0,
+        "route": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0226437,
+          49.869992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №50",
+        "demand": 15.0,
+        "route": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.021037,
+          49.860055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Маршрут #10",
+        "stroke": "#4363d8",
+        "stroke-width": 3,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.024888,
+            49.8558027
+          ],
+          [
+            23.9875336,
+            49.8533122
+          ],
+          [
+            23.967766,
+            49.8310618
+          ],
+          [
+            23.9593895,
+            49.8217266
+          ],
+          [
+            24.0226437,
+            49.869992
+          ],
+          [
+            24.021037,
+            49.860055
+          ],
+          [
+            24.024888,
+            49.8558027
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №90",
+        "demand": 13.0,
+        "route": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.075572,
+          49.8355982
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №52",
+        "demand": 13.0,
+        "route": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0449385,
+          49.8087757
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №74",
+        "demand": 6.0,
+        "route": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0631118,
+          49.7977649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №46",
+        "demand": 17.0,
+        "route": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0601864,
+          49.7845445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №131",
+        "demand": 12.0,
+        "route": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.066909,
+          49.8093996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №24",
+        "demand": 14.0,
+        "route": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0597937,
+          49.8134994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Маршрут #11",
+        "stroke": "#f58231",
+        "stroke-width": 3,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.024888,
+            49.8558027
+          ],
+          [
+            24.075572,
+            49.8355982
+          ],
+          [
+            24.0449385,
+            49.8087757
+          ],
+          [
+            24.0631118,
+            49.7977649
+          ],
+          [
+            24.0601864,
+            49.7845445
+          ],
+          [
+            24.066909,
+            49.8093996
+          ],
+          [
+            24.0597937,
+            49.8134994
+          ],
+          [
+            24.024888,
+            49.8558027
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №5",
+        "demand": 10.0,
+        "route": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0234913,
+          49.8440259
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №67",
+        "demand": 1.0,
+        "route": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0197481,
+          49.8024177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №104",
+        "demand": 12.0,
+        "route": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0199488,
+          49.7834742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №103",
+        "demand": 1.0,
+        "route": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0169421,
+          49.8086222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №31",
+        "demand": 7.0,
+        "route": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0411768,
+          49.8346302
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №55",
+        "demand": 18.0,
+        "route": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0304926,
+          49.8379185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №60",
+        "demand": 17.0,
+        "route": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0354072,
+          49.8529286
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №68",
+        "demand": 10.0,
+        "route": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0425441,
+          49.8742191
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Маршрут #12",
+        "stroke": "#911eb4",
+        "stroke-width": 3,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.024888,
+            49.8558027
+          ],
+          [
+            24.0234913,
+            49.8440259
+          ],
+          [
+            24.0197481,
+            49.8024177
+          ],
+          [
+            24.0199488,
+            49.7834742
+          ],
+          [
+            24.0169421,
+            49.8086222
+          ],
+          [
+            24.0411768,
+            49.8346302
+          ],
+          [
+            24.0304926,
+            49.8379185
+          ],
+          [
+            24.0354072,
+            49.8529286
+          ],
+          [
+            24.0425441,
+            49.8742191
+          ],
+          [
+            24.024888,
+            49.8558027
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №33",
+        "demand": 16.0,
+        "route": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9905537,
+          49.827042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №9",
+        "demand": 4.0,
+        "route": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9848151,
+          49.8166969
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №76",
+        "demand": 2.0,
+        "route": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9781614,
+          49.8080045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №65",
+        "demand": 4.0,
+        "route": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9877599,
+          49.8054422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №43",
+        "demand": 18.0,
+        "route": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9834601,
+          49.8084691
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №58",
+        "demand": 2.0,
+        "route": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.987757,
+          49.8112915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта",
+        "demand": 13.0,
+        "route": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9763821,
+          49.8135558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №73",
+        "demand": 2.0,
+        "route": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.974618,
+          49.8156845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №25",
+        "demand": 8.0,
+        "route": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9587287,
+          49.8226018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №85",
+        "demand": 10.0,
+        "route": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.95222,
+          49.828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Маршрут #13",
+        "stroke": "#46f0f0",
+        "stroke-width": 3,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.024888,
+            49.8558027
+          ],
+          [
+            23.9905537,
+            49.827042
+          ],
+          [
+            23.9848151,
+            49.8166969
+          ],
+          [
+            23.9781614,
+            49.8080045
+          ],
+          [
+            23.9877599,
+            49.8054422
+          ],
+          [
+            23.9834601,
+            49.8084691
+          ],
+          [
+            23.987757,
+            49.8112915
+          ],
+          [
+            23.9763821,
+            49.8135558
+          ],
+          [
+            23.974618,
+            49.8156845
+          ],
+          [
+            23.9587287,
+            49.8226018
+          ],
+          [
+            23.95222,
+            49.828
+          ],
+          [
+            24.024888,
+            49.8558027
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №102",
+        "demand": 15.0,
+        "route": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.992245,
+          49.801083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №87",
+        "demand": 10.0,
+        "route": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9969194,
+          49.8030986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №35",
+        "demand": 11.0,
+        "route": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0279943,
+          49.79809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №6",
+        "demand": 20.0,
+        "route": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0650475,
+          49.7952767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №123",
+        "demand": 1.0,
+        "route": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0160838,
+          49.8319846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта",
+        "demand": 4.0,
+        "route": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0213886,
+          49.8485295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Маршрут #14",
+        "stroke": "#f032e6",
+        "stroke-width": 3,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.024888,
+            49.8558027
+          ],
+          [
+            23.992245,
+            49.801083
+          ],
+          [
+            23.9969194,
+            49.8030986
+          ],
+          [
+            24.0279943,
+            49.79809
+          ],
+          [
+            24.0650475,
+            49.7952767
+          ],
+          [
+            24.0160838,
+            49.8319846
+          ],
+          [
+            24.0213886,
+            49.8485295
+          ],
+          [
+            24.024888,
+            49.8558027
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №121",
+        "demand": 23.0,
+        "route": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.032912,
+          49.8289567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №40",
+        "demand": 22.0,
+        "route": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0591893,
+          49.8378508
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Нова Пошта №34",
+        "demand": 1.0,
+        "route": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0509534,
+          49.8613744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Маршрут #15",
+        "stroke": "#e6194b",
+        "stroke-width": 3,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.024888,
+            49.8558027
+          ],
+          [
+            24.032912,
+            49.8289567
+          ],
+          [
+            24.0591893,
+            49.8378508
+          ],
+          [
+            24.0509534,
+            49.8613744
+          ],
+          [
+            24.024888,
+            49.8558027
+          ]
+        ]
+      }
+    }
+  ]
+}

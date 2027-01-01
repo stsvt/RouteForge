@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "kLJRyNOKH4I=",
+  "success": true,
+  "projectFilePath": "/Users/mac/RiderProjects/RouteForge/RouteForge.Core/RouteForge.Core.csproj",
+  "expectedPackageFiles": [
+    "/Users/mac/.nuget/packages/newtonsoft.json/14.0.1-beta2/newtonsoft.json.14.0.1-beta2.nupkg.sha512"
+  ],
+  "logs": []
+}
